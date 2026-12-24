@@ -8,4 +8,4 @@ A deadpan one-liner from a Wi-Fi router that has seen one too many
 "quick sync" meetings. Run `node main.ts` and it writes the excuse to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (falling back to `/output/entry.txt`).
 
-Bounty: https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221
+[Bounty page](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221)
